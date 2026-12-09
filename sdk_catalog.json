@@ -1,0 +1,302 @@
+{
+  "schema_version": 1,
+  "integration_platform": "linux-x86_64",
+  "bundles": {
+    "ctp": {
+      "active": "6.7.10_20250422",
+      "releases": {
+        "6.7.10_20250422": {
+          "upstream_version": "6.7.10_20250422",
+          "payload_directory": "ctp/v6.7.10_20250422_traderapi",
+          "manifest_sha256": "3b0b051c102024e03872b90f2dd5942977c2c5a99d3318f34d64cc965012a008",
+          "targets": {
+            "ctpmd": {
+              "include": "v6.7.10_20250422_api_traderapi_linux64/v6.7.10_20250422_api/v6.7.10_20250422_api_traderapi_se_linux64",
+              "library": "v6.7.10_20250422_api_traderapi_linux64/v6.7.10_20250422_api/v6.7.10_20250422_api_traderapi_se_linux64/libthostmduserapi_se.so"
+            },
+            "ctptd": {
+              "include": "v6.7.10_20250422_api_traderapi_linux64/v6.7.10_20250422_api/v6.7.10_20250422_api_traderapi_se_linux64",
+              "library": "v6.7.10_20250422_api_traderapi_linux64/v6.7.10_20250422_api/v6.7.10_20250422_api_traderapi_se_linux64/libthosttraderapi_se.so"
+            }
+          },
+          "files": {
+            "v6.7.10_20250422_api_traderapi_linux64/v6.7.10_20250422_api/v6.7.10_20250422_api_traderapi_se_linux64/ThostFtdcMdApi.h": "5bb871ef994236c746e680722a828c508d5c5b3b6463817e6ce374c0502aa646",
+            "v6.7.10_20250422_api_traderapi_linux64/v6.7.10_20250422_api/v6.7.10_20250422_api_traderapi_se_linux64/ThostFtdcTraderApi.h": "1bca34c3014f3632d10cbd14a0e1edba89efc345a0ded1ed7815f515be25f025",
+            "v6.7.10_20250422_api_traderapi_linux64/v6.7.10_20250422_api/v6.7.10_20250422_api_traderapi_se_linux64/ThostFtdcUserApiDataType.h": "bb598d2db28b135a3edb5ed8199cc88e178630c16ca01aa3506836e5f38a6494",
+            "v6.7.10_20250422_api_traderapi_linux64/v6.7.10_20250422_api/v6.7.10_20250422_api_traderapi_se_linux64/ThostFtdcUserApiStruct.h": "ec277007399946a273e499106c086af84df8dc6ac6b99895c99efda7689522fc",
+            "v6.7.10_20250422_api_traderapi_linux64/v6.7.10_20250422_api/v6.7.10_20250422_api_traderapi_se_linux64/error.dtd": "dd55164c51f78d5e75144bdfeb82732ff10adb9ef9d7b9acb1acfe660c40b93f",
+            "v6.7.10_20250422_api_traderapi_linux64/v6.7.10_20250422_api/v6.7.10_20250422_api_traderapi_se_linux64/error.xml": "67bcaa14a357bcf40eb3ac87a72d551c250a1d7fed624da5dca8425a37a1a1a3",
+            "v6.7.10_20250422_api_traderapi_linux64/v6.7.10_20250422_api/v6.7.10_20250422_api_traderapi_se_linux64/libthostmduserapi_se.so": "da226578903ee7915b0e801354e04d8769f3ca98a07bcab7119c80576848fd1d",
+            "v6.7.10_20250422_api_traderapi_linux64/v6.7.10_20250422_api/v6.7.10_20250422_api_traderapi_se_linux64/libthosttraderapi_se.so": "6124cc43d3331adeb88b9a35fc39162a076103b2e215a041d7848f5d80c3bfde",
+            "v6.7.10_20250422_winApi/traderapi/20250422_traderapi64_se_windows/ThostFtdcMdApi.h": "f82c62a405609d814b9151a588e33016033cf5c8f39def0d76d170f219941645",
+            "v6.7.10_20250422_winApi/traderapi/20250422_traderapi64_se_windows/ThostFtdcTraderApi.h": "d4c60341ca62a7b28882605432499a669559c28ee57a9e8adc3ce837a20f435d",
+            "v6.7.10_20250422_winApi/traderapi/20250422_traderapi64_se_windows/ThostFtdcUserApiDataType.h": "534474275ad45a8e5ee7cbdd2367296e38617ad93d8c7c58f1cb70a16dc85a6f",
+            "v6.7.10_20250422_winApi/traderapi/20250422_traderapi64_se_windows/ThostFtdcUserApiStruct.h": "e9229dab133575949ba8faab9e0176795985e0f547d8195b54fed6f5d9588a92",
+            "v6.7.10_20250422_winApi/traderapi/20250422_traderapi64_se_windows/error.dtd": "dd55164c51f78d5e75144bdfeb82732ff10adb9ef9d7b9acb1acfe660c40b93f",
+            "v6.7.10_20250422_winApi/traderapi/20250422_traderapi64_se_windows/error.xml": "67bcaa14a357bcf40eb3ac87a72d551c250a1d7fed624da5dca8425a37a1a1a3",
+            "v6.7.10_20250422_winApi/traderapi/20250422_traderapi64_se_windows/thostmduserapi_se.dll": "d20a7e309821836c8ede37eeb56fdebf81dbe7c224014eb357c815a02eaf5d63",
+            "v6.7.10_20250422_winApi/traderapi/20250422_traderapi64_se_windows/thostmduserapi_se.lib": "ef868910151cda51cb6ea54abfb67253e2fb6201eed095c67c073c4eb5fea7c4",
+            "v6.7.10_20250422_winApi/traderapi/20250422_traderapi64_se_windows/thosttraderapi_se.dll": "5b35922249d4a77cc47c6e92a8610829afb7f60f404c51c4e58f5ffbd941e9ff",
+            "v6.7.10_20250422_winApi/traderapi/20250422_traderapi64_se_windows/thosttraderapi_se.lib": "0ad09ae697cdad99286b0bcf1dd11c14a31b5954b9aaaa14246e0739c243e889",
+            "v6.7.10_20250422_winApi/traderapi/20250422_traderapi_se_windows/ThostFtdcMdApi.h": "f82c62a405609d814b9151a588e33016033cf5c8f39def0d76d170f219941645",
+            "v6.7.10_20250422_winApi/traderapi/20250422_traderapi_se_windows/ThostFtdcTraderApi.h": "d4c60341ca62a7b28882605432499a669559c28ee57a9e8adc3ce837a20f435d",
+            "v6.7.10_20250422_winApi/traderapi/20250422_traderapi_se_windows/ThostFtdcUserApiDataType.h": "534474275ad45a8e5ee7cbdd2367296e38617ad93d8c7c58f1cb70a16dc85a6f",
+            "v6.7.10_20250422_winApi/traderapi/20250422_traderapi_se_windows/ThostFtdcUserApiStruct.h": "e9229dab133575949ba8faab9e0176795985e0f547d8195b54fed6f5d9588a92",
+            "v6.7.10_20250422_winApi/traderapi/20250422_traderapi_se_windows/error.dtd": "dd55164c51f78d5e75144bdfeb82732ff10adb9ef9d7b9acb1acfe660c40b93f",
+            "v6.7.10_20250422_winApi/traderapi/20250422_traderapi_se_windows/error.xml": "67bcaa14a357bcf40eb3ac87a72d551c250a1d7fed624da5dca8425a37a1a1a3",
+            "v6.7.10_20250422_winApi/traderapi/20250422_traderapi_se_windows/thostmduserapi_se.dll": "727be69ed4ff0f3356cbbcfa406b82094cbbd6d3024f92b2ef71712ece7d8a1d",
+            "v6.7.10_20250422_winApi/traderapi/20250422_traderapi_se_windows/thostmduserapi_se.lib": "be04ed79002a5db43a6210eee3ee7ad6a7baa055eb5e280240e855c796a56b29",
+            "v6.7.10_20250422_winApi/traderapi/20250422_traderapi_se_windows/thosttraderapi_se.dll": "dbe4f878d8cca597c5f3fac6126cf2ac7f13d221b006863c32ff96f319cca809",
+            "v6.7.10_20250422_winApi/traderapi/20250422_traderapi_se_windows/thosttraderapi_se.lib": "f5bd15c9cb7bc75b545f07105e705040a648a7857ac56581c8f6f5432a804d8e"
+          }
+        }
+      }
+    },
+    "yd": {
+      "active": "1.486.96.84",
+      "releases": {
+        "1.486.96.84": {
+          "upstream_version": "1.486.96.84",
+          "payload_directory": "yd/ydClient_v1.486.96.84",
+          "manifest_sha256": "9f09e704ea078d7d1912545c31a1cbaaafedddf44b21be7979205c2ed1b0cf4c",
+          "targets": {
+            "ydtd": {
+              "include": "ydAPI_c++/include",
+              "library": "ydAPI_c++/linux64/libyd.so"
+            },
+            "ydmd": {
+              "include": "ydAPI_c++/include",
+              "library": "ydAPI_c++/linux64/libyd.so"
+            }
+          },
+          "files": {
+            "YDClient/win32/YDClient.exe": "05889e5dd10488548e980dc4f3a0eb724722710759118f5ecb8673669f08a883",
+            "YDClient/win32/YDClient.ini": "d263f3fb8a154ca1322c362932cfad11104b9e17bb87eb0f58638559811544ab",
+            "YDClient/win32/error_code.csv": "9321257124b58d97ed26a1431182ce1d69e76db6143d73029885a43d72a5f51a",
+            "YDClient/win32/yd.dll": "211c225c1567f9adad2e4c2d5f4e424e974b2a43c3a936c0e01d5f67fc354cf8",
+            "YDClient/win64/YDClient.exe": "e2d54e69ba6c1b7cd98a4fc2f40d095705d1d77e3499d1115582d8805013743a",
+            "YDClient/win64/YDClient.ini": "d263f3fb8a154ca1322c362932cfad11104b9e17bb87eb0f58638559811544ab",
+            "YDClient/win64/error_code.csv": "9321257124b58d97ed26a1431182ce1d69e76db6143d73029885a43d72a5f51a",
+            "YDClient/win64/yd.dll": "e7e5e60a03401216b5438960c4f2382115d6dc9fa7c652a9b777aa3d31e83ca6",
+            "YDClient/yd_client_user_manual.pdf": "357084e65c652c24f9eabe61fa173061204546205f1becf3f0233d872686402b",
+            "release_note.md": "204cb4ac15d23bb0062596ff32a626980b158fa15041ddf2dbe51e24592e9488",
+            "ydAPI_c++/error_code.csv": "9321257124b58d97ed26a1431182ce1d69e76db6143d73029885a43d72a5f51a",
+            "ydAPI_c++/example/Example1.cpp": "6feabd727fa0678060a007d06ffc0ac8d8d1ba7d46a0571c19454f5812f67a96",
+            "ydAPI_c++/example/Example2.cpp": "34bb6b0fa902bb38f861eb51a3248b589bb1a8d9b75dafab40e145f02c75842e",
+            "ydAPI_c++/example/Example3.cpp": "0bdbb68d68381bbdd278859290decaac3d1495aae731482220eeecab6860cb07",
+            "ydAPI_c++/example/Example4.cpp": "b2e57b0fd30e81b35376744705688e343c1a488abe72bd483f68339b54b2ab25",
+            "ydAPI_c++/example/Example5.cpp": "7f38bad4462e4a93fc7b5caa7d15f32798d1138d2fcf19cdd8ddea010124bd22",
+            "ydAPI_c++/example/Example6.cpp": "f5c9772246830f7856b0fe74f3dea46a41914d02db5c212a1d25232bdddd2be7",
+            "ydAPI_c++/example/Example7.cpp": "222aab5ce1718bb6df6628701d065d1adfa1c891b9cb4d1c09af7f3f054dcbab",
+            "ydAPI_c++/example/Example8.cpp": "075aecbf650e36cb29b18be215c3cde7d1c76c7f5875ac6ea1861c8fc20efdb0",
+            "ydAPI_c++/example/Example9.cpp": "5be39c56a0056c1e690a3c01b84201ac628a8948e7b3ef2f347c76906c6ee94a",
+            "ydAPI_c++/example/config.txt": "e75a9cb59a8f2432997e81021bf4d1b25a0f1db678ce206513c5f0af606b41b7",
+            "ydAPI_c++/example/ydExample.cpp": "85efd01c26cb456f8e04d11a46704b6e292b71d2f09c4106e31154c8ab2880f8",
+            "ydAPI_c++/example/ydExample.h": "2ff4710b82c7ff4cb4042cc51b06176e53e138a57b75b947f35815c26ae8b446",
+            "ydAPI_c++/include/ydApi.h": "317947a6c23bccb2eaaccb5087f3b74f7781967324bab9e4c360aabf87507bb4",
+            "ydAPI_c++/include/ydDataStruct.h": "d4fa58bacfeda3933a57916d15806051c4ce854318b76262f7dae030ac4a4d41",
+            "ydAPI_c++/include/ydDataType.h": "cdd001eea29a9b244212c91fa10783864f2d2112afc364693e8a33ac0417c693",
+            "ydAPI_c++/include/ydError.h": "f24cddb7c7870fc772b095e19fc28cacb16b949a1fb0a5fa4e647bee1bc4ea5c",
+            "ydAPI_c++/include/ydUtil.h": "fe8bab5649ac9ddd75c11d5564ef20e73a289214782ee4fa301aa3317bea1acf",
+            "ydAPI_c++/linux64/libyd.so": "3f7d52459cd02f773094bf4f4bdfb98edade6ec0cbb96a11f96684aaad3244b5",
+            "ydAPI_c++/win32/yd.dll": "211c225c1567f9adad2e4c2d5f4e424e974b2a43c3a936c0e01d5f67fc354cf8",
+            "ydAPI_c++/win32/yd.lib": "6132a5d9c21f66e5c91f2a6873f3f97d284ffb35f366ed218d695902ad28a725",
+            "ydAPI_c++/win64/yd.dll": "e7e5e60a03401216b5438960c4f2382115d6dc9fa7c652a9b777aa3d31e83ca6",
+            "ydAPI_c++/win64/yd.lib": "da4e6a75ef87b3d3c5fb0401075d6f618791131aa0f08ea94c732483a3b4f1e5",
+            "ydAPI_c++/yd_c++_api_programming_guide.pdf": "393f97ae6cca170548dce7e9bc3e060d1f81882a6294abce16721815e216266f",
+            "ydAPI_c++/yd_c++_api_programming_guide_en.pdf": "6d0d474c80388992bb0f55eb7683d9252a33976bbb7346c84a02ae6b6793e68b",
+            "ydAPI_python/error_code.csv": "9321257124b58d97ed26a1431182ce1d69e76db6143d73029885a43d72a5f51a",
+            "ydAPI_python/examples/instruments.py": "335ad7d1a795de2c171199351e2c5dfdc4ed7bf6e103548d66bb6b78659255b0",
+            "ydAPI_python/examples/marketdata.py": "b3183ddf7fa2f1cba425fa23f6ab88675707ea967122398c417915a4b5c58c4b",
+            "ydAPI_python/examples/order.py": "3933173adb18ff26d0d8ec57cc232c183ffb1c6479a75a4502edf56c209ef8db",
+            "ydAPI_python/examples/ydclient.ini": "11b57c4cb0cd446e641c3b89f670c18f2f57819d72c4e1ee06a18a46430cafac",
+            "ydAPI_python/pyyd-1.486.96.85-cp39-cp39-linux_x86_64.whl": "7ee8aa44fec8cd627ac6cad492d5477526bdcd1fd32eb92701bcf19f5cd6508f",
+            "ydAPI_python/pyyd-1.486.96.85-cp39-cp39-win_amd64.whl": "64ab3ffc8d639538a3dab53ea2963be3e772f6453874e6183ca0812fb0e9025d",
+            "ydAPI_python/pyyd_api.txt": "7b88d4917aa6512ef51a90685fe28deb608547c4f8ad5b9a63cbb15a4c0cf697",
+            "ydAPI_python/readme.txt": "27d7a4b818ba29ee53f6aa227a77200833357d25c6d6ad38037a9e136e10100a",
+            "ydCTP/error_code.csv": "9321257124b58d97ed26a1431182ce1d69e76db6143d73029885a43d72a5f51a",
+            "ydCTP/example/YDClient.ini": "15df3153ce8ab322c24fe0411d0471cfc0a82b5190668fe7c201d38a12ab9f09",
+            "ydCTP/example/build.bat": "d7bca8b69fa5fc2b5b9be02d6b8f00d44b5e7492f6c481ca6efc9eef5f9b2f19",
+            "ydCTP/example/build.sh": "60415ecb33eb986f3d58f4f3d773c61bd1324824cb2027c62267364f5f590c69",
+            "ydCTP/example/yd_ctp_example1.cpp": "bb71684b2fda1435cf8f2ba7b5dfd2b26ddaae2494297dc455910b2316c25471",
+            "ydCTP/include/ThostFtdcMdApi.h": "587b6378c774639ae2a62d4f702b2b4f9cbf4d634a6f625c2308ac1970e6dca5",
+            "ydCTP/include/ThostFtdcTraderApi.h": "5661c6a179fe7e653455f8d6e40f957ab21cd533a81ee393df4474734c44aa47",
+            "ydCTP/include/ThostFtdcUserApiDataType.h": "2567b40d585b314dbd009ae0ff6b8f0a18f6011494a538a896a898595f160b48",
+            "ydCTP/include/ThostFtdcUserApiStruct.h": "81a1f36c128ff8a89512952b038e28d378971edb44f8d421729c720884e9d4de",
+            "ydCTP/include/error.dtd": "a94aecdb30de057c7a883e88f0c8ad0ce5f76cb0f00cfee5a0dadba6f8264a3a",
+            "ydCTP/include/error.xml": "5851a66003410b1a3e905e11ddbd5ecef332230df4881fb81ea126c6b9a0445c",
+            "ydCTP/linux64/thostmduserapi_se.so": "e581b637c060f69d1cc73ad771f37a1620be706b632971684f27762d47e79bca",
+            "ydCTP/linux64/thosttraderapi_se.so": "6fd72a701292d29b19bc1ce4c495be1c5ef433d2a62cf0fe6c12578332732158",
+            "ydCTP/linux64/yd.so": "3f7d52459cd02f773094bf4f4bdfb98edade6ec0cbb96a11f96684aaad3244b5",
+            "ydCTP/win32/thostmduserapi_se.dll": "977af56d0971c92b8dca5e2bbe21b21d3453662f1fd0d97e8a28b86d29365be5",
+            "ydCTP/win32/thostmduserapi_se.lib": "37f29007bc00481a27ef93c70ef2d2a01d9dd3f5189ec6e28e0bae6bfd6e61a9",
+            "ydCTP/win32/thosttraderapi_se.dll": "07c61c04286083c3fb9c9d58b241a27114b02b73cdd9d81656a4c1bb92f86ec2",
+            "ydCTP/win32/thosttraderapi_se.lib": "a5015e77a722ebfb88d27e61f7b85ed412108877c5751f91e734ce02fd185fcd",
+            "ydCTP/win32/yd.dll": "211c225c1567f9adad2e4c2d5f4e424e974b2a43c3a936c0e01d5f67fc354cf8",
+            "ydCTP/win64/thostmduserapi_se.dll": "d73b593b8f2950eadedd368ea2be77110a614df234d783a1272b8b1d536fc142",
+            "ydCTP/win64/thostmduserapi_se.lib": "baa420a0fcbdd288e25b7e4ae2ef3b43a14dfb7b5ec0aa5482a27ac5ecbe593d",
+            "ydCTP/win64/thosttraderapi_se.dll": "d5fa3e07c73395ffe7382a5f31a2e878c6b7ece2a5a53a7dffa5e70198b653c3",
+            "ydCTP/win64/thosttraderapi_se.lib": "ffeef20a9abc4cddbe58ac9ff8bbf3a6cdcb6a964bac83c995562979319c6284",
+            "ydCTP/win64/yd.dll": "e7e5e60a03401216b5438960c4f2382115d6dc9fa7c652a9b777aa3d31e83ca6",
+            "ydFundClient/YDFundClient.exe": "4447829ef931fed29953ccd0efc1560227a4a0ad4a601c98eb943f6d565f7e6c",
+            "ydFundClient/YDFundClient.ini": "c5d77e72bb153cdd53ccb949559bf2b979cc4bbe5514e0997c99f8069c6b79ac",
+            "ydFundClient/ydm.dll": "b217c1c9b09a7d0354c3abce5cf52a8396b1ba0ce18b65f3bb1ae09168ceeb00",
+            "ydInitVerify/linux64/thosttraderapi_se.so": "c7afcb7c827c3a2c92d915879c68e2c80f868a048e0cffd6cbc3bd3891e4aaf4",
+            "ydInitVerify/linux64/thosttraderapi_se_stock.so": "7b398a84c26f8731b471ade075ab6209741c43c82b4d830a05f1053ce0a16156",
+            "ydInitVerify/linux64/yd.ini": "12cd9998ee2ba476444b6d8234325396d5a9b6e7cc4d711182544803adbed8ca",
+            "ydInitVerify/linux64/yd.so": "3f7d52459cd02f773094bf4f4bdfb98edade6ec0cbb96a11f96684aaad3244b5",
+            "ydInitVerify/linux64/ydInitVerify": "43732f00bdcead4373902e1fa46e9af762677e3f3e8c944e4a461b9cd44bf20a",
+            "ydInitVerify/win64/thosttraderapi_se.dll": "a05326d02be3dbe8334632b247ea6e0cb04cea789753ed389a01a7eae27b0182",
+            "ydInitVerify/win64/thosttraderapi_se_stock.dll": "323894c32d61860e2e6ef89b783094cf5f4d5ca88d758566c43d8476dc0d31bd",
+            "ydInitVerify/win64/yd.dll": "211c225c1567f9adad2e4c2d5f4e424e974b2a43c3a936c0e01d5f67fc354cf8",
+            "ydInitVerify/win64/yd.ini": "12cd9998ee2ba476444b6d8234325396d5a9b6e7cc4d711182544803adbed8ca",
+            "ydInitVerify/win64/ydInitVerify.exe": "6030e95a613bd8f72bf850d581fb755449a402d3c6faff6184dca43b820dd928",
+            "ydSysInfo/include/ydSysInfo.h": "aaccaa8b6b50890a4889274aa4179010bfcc3a93e99e60e6ca7a44d5c8b42739",
+            "ydSysInfo/linux64/ydSysInfo.so": "3f18e75b40c8f3a1d0cd8f876b473dde9b96e9c0592f799ad580c08f0d4bdd65",
+            "ydSysInfo/win64/ydSysInfo.dll": "81acd137c4a42b1deb0972d4aaf92e60515bd9626c30323c59d3e90b45b0f00b",
+            "ydSysInfo/win64/ydSysInfo.lib": "ae54713545de90b914b1a53c07937dea97c97670badc0869e8c7c1c09c23dfb1",
+            "ydTransferClient/YDTransferClient.exe": "941af41b6be81ff8da8392bbe1b7a1bfb7e6e5cdc53e3965b0ffd8f530d9c40d",
+            "ydTransferClient/YDTransferClient.ini": "500de849b9d015139a0924d634863383df1e2d83ea882319af80c8357a0ecd67",
+            "ydTransferClient/ydSysInfo.dll": "81acd137c4a42b1deb0972d4aaf92e60515bd9626c30323c59d3e90b45b0f00b",
+            "ydTransferClient/ydm.dll": "b217c1c9b09a7d0354c3abce5cf52a8396b1ba0ce18b65f3bb1ae09168ceeb00",
+            "ydcmd/config.txt": "e75a9cb59a8f2432997e81021bf4d1b25a0f1db678ce206513c5f0af606b41b7",
+            "ydcmd/yd.so": "3f7d52459cd02f773094bf4f4bdfb98edade6ec0cbb96a11f96684aaad3244b5",
+            "ydcmd/ydcmd": "5ec9ea0264f1a72e8f8a98cf115712c2299a9419d764bec518841db6bd314e75"
+          },
+          "component_versions": {
+            "python_wheels": "1.486.96.85"
+          }
+        }
+      }
+    },
+    "nano_shfe": {
+      "active": "content-2dec11307406",
+      "releases": {
+        "content-2dec11307406": {
+          "upstream_version": null,
+          "payload_directory": "nano/shfe",
+          "manifest_sha256": "2dec11307406c2c2adea32c99866bf56e27121fc3b55dbef0a015c788149a57f",
+          "targets": {
+            "nano_shfe": {
+              "include": ".",
+              "library": "libshfe_recv.so"
+            }
+          },
+          "files": {
+            "commonheader.h": "4866f31a855d04d86568c993cb3ce60530b8d26736da98e0ae4193a38865282c",
+            "libshfe_recv.so": "58820eb211a8e8bab3e26220cc2be5085b94a9e35f2523ec5692b8b4fc822fb8"
+          }
+        }
+      }
+    },
+    "nano_cffex": {
+      "active": "content-3cd77edd56b0",
+      "releases": {
+        "content-3cd77edd56b0": {
+          "upstream_version": null,
+          "payload_directory": "nano/cffex",
+          "manifest_sha256": "3cd77edd56b0f87dbd17f9eeca4ef63fee85fe9d3e43d2cf1036b73663696084",
+          "targets": {
+            "nano_cffex": {
+              "include": ".",
+              "library": "libcffexfunc.so",
+              "extra_libraries": [
+                "exanic"
+              ]
+            }
+          },
+          "files": {
+            "cffex_md.h": "6c4942b3016170a596de2d06d27212056f4bd68e4bd336b90080af92d6c3c0f3",
+            "libcffexfunc.so": "4f6822f5e7aa95fd362b81953b652bc6a70ab638a2015617729909e7dcfa1f13",
+            "libexanic.a": "377a0d7548cc6b491023bb385fa0d4bfa3f3c041d12562b495afc70760fc6dd3"
+          }
+        }
+      }
+    },
+    "nano_dce_u50": {
+      "active": "content-7cfc9e518361",
+      "releases": {
+        "content-7cfc9e518361": {
+          "upstream_version": null,
+          "payload_directory": "nano/dce_u50",
+          "manifest_sha256": "7cfc9e51836104bdf2d876968c025ba568403820d6c296378c92aec6ce201116",
+          "targets": {
+            "nano_dce_u50": {
+              "include": ".",
+              "library": "libdce_nano_u50.so"
+            }
+          },
+          "files": {
+            "NanoDceMdApi.h": "f0454ecf2f312775ce1a0b9053a3f5bc92ff2ec296275f56cb1191b42770fb21",
+            "NanoDceMdStruct.h": "e81e4fd4c848d82045f7d02456ca6e6b989924b3a290b4fd52d8981b01cbfb95",
+            "libdce_nano_u50.so": "7eacbb67f384508c1384c55b7cc6e447e015a96650cf3437588873206e04a67c"
+          }
+        }
+      }
+    },
+    "nano_gfex_u50": {
+      "active": "content-82db8ae62a4c",
+      "releases": {
+        "content-82db8ae62a4c": {
+          "upstream_version": null,
+          "payload_directory": "nano/gfex_u50",
+          "manifest_sha256": "82db8ae62a4c62d4cb853c5b6ce0f8b41aff67f4d396ef6cde46060df89013df",
+          "targets": {
+            "nano_gfex_u50": {
+              "include": ".",
+              "library": "libgfex_nano_u50.so"
+            }
+          },
+          "files": {
+            "NanoGfexMdApi.h": "dcd60389e3e1db5cce55a5653ea162c359fa8cc3be39dcb1238e8d2a82a1effc",
+            "NanoGfexMdStruct.h": "863080ed6861a36192eabc74a3023b2233ae372c5e05dd7882a3aabc05d657f6",
+            "libgfex_nano_u50.so": "1c413ed8f7ffc39dc92ea2c5da00b1c653329f15859507453f516a735779e037"
+          }
+        }
+      }
+    },
+    "nano_shfe_u50": {
+      "active": "content-25cafa744128",
+      "releases": {
+        "content-25cafa744128": {
+          "upstream_version": null,
+          "payload_directory": "nano/shfe_u50",
+          "manifest_sha256": "25cafa744128ed83a73c2568b2d32bff6477be37e636d32f333420356759bdb5",
+          "targets": {
+            "nano_shfe_u50": {
+              "include": ".",
+              "library": "libshfe_u50_threads.so"
+            }
+          },
+          "files": {
+            "NanoShfeMdApi.h": "b86d736d73955310eba6de516a3ba90bfcb4320f3b7398e307c1b1d6721edcc7",
+            "NanoShfeMdStruct.h": "11a776dfab9e1ec4b8c6ddff22aedcfd1df1b20e4ae71266209e53e59e4428fe",
+            "libshfe_u50_threads.a": "287fc2bd6e1da5764383d445f85bdbdb6fa33d5e1108c61b2110b81811f89dbf",
+            "libshfe_u50_threads.so": "3003d804f31e87d2e8a0c792836c661a48c842f34416d13261b42395490a3afd"
+          }
+        }
+      }
+    },
+    "nano_czce_u50": {
+      "active": "content-b7edef64799a",
+      "releases": {
+        "content-b7edef64799a": {
+          "upstream_version": null,
+          "payload_directory": "nano/czce_u50",
+          "manifest_sha256": "b7edef64799a6e75a9e0c914d3b9a7959b3129d7d8fe7704259f5d3ebca882f0",
+          "targets": {
+            "nano_czce_u50": {
+              "include": ".",
+              "library": "libzce_nano_u50.so"
+            }
+          },
+          "files": {
+            "NanoZceMdApi.h": "4a98cb96579b7321d0095a7869e29ed11bef29b1285668a90952d5edf5c08c7a",
+            "NanoZceMdStruct.h": "6ce3b7985455b0c939076d549fcae01be6c68190dbb1a49c9affdadfbd598638",
+            "libzce_nano_u50.so": "007886ad9b8befb899bc6697aac2d290cf79f5758f0fe5cb1ceaa62779dabd56"
+          }
+        }
+      }
+    }
+  }
+}
