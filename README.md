@@ -8,8 +8,8 @@ identifier, integration platform, and SHA-256 of every package file.
 The package directories hold the original SDK files. The checkout is the
 default SDK root. Use `VENDOR_SDK_ROOT` to build against a separate package
 location. Keep account and site configuration in their private sources.
-Use the public catalog when working with separately obtained SDKs.
-[Public SDK catalog](https://github.com/univquant/vendor-sdks-catalog).
+Use this repository for the SDK catalog, CMake targets and available packages.
+The previous catalog and package repositories are read-only archives.
 
 ```sh
 python3 tools/sdk_catalog.py list
