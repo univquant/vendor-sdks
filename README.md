@@ -1,7 +1,7 @@
-# Universe vendor SDKs
+# Vendor SDKs
 
 This repository defines the SDK packages consumed by the trading and market-data
-adapters. Universe links the stable targets in `sdk_catalog.json`. The catalog
+adapters. The adapters link the stable targets in `sdk_catalog.json`. The catalog
 records each bundle's active release, vendor package version or content-based
 identifier, integration platform, and SHA-256 of every package file.
 
@@ -32,7 +32,7 @@ python3 tools/sdk_catalog.py verify --bundle yd --release 1.486.96.84
    uppercase bundle name. Run the common acceptance standard for each trading
    gateway or market-data source affected by the SDK change.
 4. Change `active` after acceptance. Commit the catalog and record the tested
-   SDK repository revision with the Universe build and acceptance evidence.
+   SDK repository revision with the adapter build and acceptance evidence.
    Rebuild against the prior recorded revision and package when rolling back.
 
 The top-level vendor directories contain the payload layouts. `cmake/` defines
