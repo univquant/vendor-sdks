@@ -5,13 +5,11 @@ adapters. The adapters link the stable targets in `sdk_catalog.json`. The catalo
 records each bundle's active release, vendor package version or content-based
 identifier, integration platform, and SHA-256 of every package file.
 
-Place SDK payloads in the directories recorded in `sdk_catalog.json`. An SDK
-payload checkout mounted separately can be selected with `VENDOR_SDK_ROOT`.
-Use the vendor's designated distribution channel to obtain packages. Only
-distribute packages to an audience covered by their redistribution terms.
-Store account, site and endpoint configuration separately from SDK payloads.
-Project members can use the separately versioned package mirror as their SDK
-root. [Private SDK package mirror](https://github.com/univquant/vendor-sdks-payloads).
+The package directories hold the original SDK files. The checkout is the
+default SDK root. Use `VENDOR_SDK_ROOT` to build against a separate package
+location. Keep account and site configuration in their private sources.
+Use the public catalog when working with separately obtained SDKs.
+[Public SDK catalog](https://github.com/univquant/vendor-sdks-catalog).
 
 ```sh
 python3 tools/sdk_catalog.py list
