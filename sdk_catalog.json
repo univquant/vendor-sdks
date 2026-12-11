@@ -297,6 +297,53 @@
           }
         }
       }
+    },
+    "shengli_stock": {
+      "active": "trade-1.3.8.19038-quote-ec2214665bbd",
+      "releases": {
+        "trade-1.3.8.19038-quote-ec2214665bbd": {
+          "payload_directory": "shengli/trade-1.3.8.19038-quote-ec2214665bbd",
+          "manifest_sha256": "3bf80a92aaf97d69672a9a540d4468885a7929572f3f82a9d4062cb35e9b6ce7",
+          "files": {
+            "include/EESQuoteApi.h": "3d74a50a433e93085adade55287883e3cc705d86587a49d5348b1d6289b805f7",
+            "include/EESQuoteDefine.h": "cdf9821418b56ed5702995916287ee5fc429d5ed9fb3c15f52ce743a3fe08270",
+            "include/RejectReasonDesc.h": "17b24971212e760a2d8b34601bd0758ca4102dabecd07a23e23c04ca7f4fb39f",
+            "include/ShengliStockTraderApi.h": "07ca5e1d7d6c380d95883a34425cd9b51d403329055279708473649d32a82d4d",
+            "include/ShengliStockTraderErr.h": "1b1aadf04c6ab598673740ae17f3d15143cf1678c46a7cd4d9961bafcc5a8856",
+            "include/ShengliStockUserApiCommonStruct.h": "7320c3e021e80adcd6867e286cabdef6b8f57e27da46380fc9e015dba4e38eee",
+            "include/ShengliStockUserApiDataType.h": "cebe5c399d64547442246a1b4b9f67026f18e8a09b92cbf50746a2c1d8b2f71b",
+            "include/ShengliStockUserTraderApiStruct.h": "a3d2a5b804bef03f52b2d54f30c0c9e68423dd268906729a93fbeecf6d7a1887",
+            "include/shengli_systeminfo.h": "96303fe436c1b6aea172bb306a5e426760b3b14fc72f4258a9402f13b9591439",
+            "lib/libRemStockQuoteApi.so": "ec2214665bbd2bc2da47936c1678c0e8db8fbe83e9fe5dc00b4bdd0aa3fd84e0",
+            "lib/libRemStockTradeApi.so": "cfcdad5850328ee978503c20a88a3006d80f6c63d6e66b6089799006fed3641f",
+            "lib/libcrypto.so.10": "957ef7816386e03c1b248dd9974829f7be199745a05f4cdae489f1e3d7073d65",
+            "lib/libsymbol_info.so": "637a5762feabda60077a14a8926ecfb758d65e63edd7e21372c1563fc801c81c"
+          },
+          "upstream_version": "1.3.8.19038",
+          "component_versions": {
+            "trade": "1.3.8.19038",
+            "quote": "content-ec2214665bbd"
+          },
+          "targets": {
+            "shengli_stock_td": {
+              "include": "include",
+              "library": "lib/libRemStockTradeApi.so"
+            },
+            "shengli_stock_md": {
+              "include": "include",
+              "library": "lib/libRemStockQuoteApi.so"
+            },
+            "shengli_stock_symbol_info": {
+              "include": "include",
+              "library": "lib/libsymbol_info.so"
+            },
+            "shengli_stock_crypto": {
+              "include": "include",
+              "library": "lib/libcrypto.so.10"
+            }
+          }
+        }
+      }
     }
   }
 }
