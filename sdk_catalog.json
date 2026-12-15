@@ -299,7 +299,7 @@
       }
     },
     "shengli_stock": {
-      "active": "trade-1.3.8.19038-quote-ec2214665bbd",
+      "active": "trade-1.3.243.13003-quote-ec2214665bbd",
       "releases": {
         "trade-1.3.8.19038-quote-ec2214665bbd": {
           "payload_directory": "shengli/trade-1.3.8.19038-quote-ec2214665bbd",
@@ -339,6 +339,53 @@
             },
             "shengli_stock_crypto": {
               "include": "include",
+              "library": "lib/libcrypto.so.10"
+            }
+          }
+        },
+        "trade-1.3.243.13003-quote-ec2214665bbd": {
+          "payload_directory": "shengli/trade-1.3.243.13003-quote-ec2214665bbd",
+          "manifest_sha256": "91723a956b276f023d440f0ef2a9df69e578aee0da83d45041ab01f961554bac",
+          "files": {
+            "include/quote/EESQuoteApi.h": "3d74a50a433e93085adade55287883e3cc705d86587a49d5348b1d6289b805f7",
+            "include/quote/EESQuoteDefine.h": "cdf9821418b56ed5702995916287ee5fc429d5ed9fb3c15f52ce743a3fe08270",
+            "include/trading/RejectReasonDesc.h": "6bca146e8203698878123c127acf90be982013bafd91e6214fcddb10ecdff8d1",
+            "include/trading/ShengliOptTradeRawMsgClientReq.h": "28ecd11872d7b97f0ae0268db426b4df469986f76ab64bda6dc7eabdcd368b48",
+            "include/trading/ShengliStockRemReportDbErr.h": "f08db17bab474e891038f433ffaf19ccc402cfa85215b9ede1d1b21169c2766b",
+            "include/trading/ShengliStockTraderApi.h": "ca1c43048fbaab273985219fd29d97bd1817a088a11b64ad4baffdec495cdc93",
+            "include/trading/ShengliStockTraderApiCnf.h": "89beb9c8194e94a0c44bc0034c65db9d8ef1380d2600b7d7ab1e09ff2c599ac2",
+            "include/trading/ShengliStockUserApiDataType.h": "605da8f5e81d22f031af1774add68a4006a8d3b1d449a7b726c02ee3305b4e79",
+            "include/trading/ShengliStockUserApiErr.h": "b19e3a28be7b64ed05182406bc89cfa117ec279f94e1d91ef9599254414b0e20",
+            "include/trading/ShengliStockUserTraderApiStruct.h": "02ff7b19a1f6dc0a3ead03629da57e974db6fd160e72283ffe5e68fcbdc80c89",
+            "include/trading/fix_str.h": "46125dc93aa7dc86a2461306cb0d6404995c0cb7944f3da0a6e81b83d51e84b5",
+            "include/trading/shengli_systeminfo.h": "69f65b70108d972bf31f33983a03dfc6358562cce9d918eb69d7316b4e087c77",
+            "lib/libRemStockQuoteApi.so": "ec2214665bbd2bc2da47936c1678c0e8db8fbe83e9fe5dc00b4bdd0aa3fd84e0",
+            "lib/libRemStockTradeApi_1.8.so": "ad3556b313bd0854009ececb8dc3b58d0332b9821c32cc0b20d108fc3a586e4d",
+            "lib/libcrypto.so.10": "d521207785b92d216543b7be93843d9181ca70f434fb968f91db306a01be6275",
+            "lib/libssl.so.10": "d62cf24f467395712d31c37ad51b8a5cde3fe2d20efd3dec54f8d103bbf12db6",
+            "licenses/OpenSSL-LICENSE": "c8f60f4842bbad0353f5d81620e72b168b5638ca3a0a999f5da113b22491612e"
+          },
+          "upstream_version": "1.3.243.13003",
+          "component_versions": {
+            "trade": "1.3.243.13003",
+            "quote": "content-ec2214665bbd",
+            "openssl": "compat-openssl10-1.0.2o-4.el8_10.4.x86_64"
+          },
+          "targets": {
+            "shengli_stock_td": {
+              "include": "include/trading",
+              "library": "lib/libRemStockTradeApi_1.8.so"
+            },
+            "shengli_stock_md": {
+              "include": "include/quote",
+              "library": "lib/libRemStockQuoteApi.so"
+            },
+            "shengli_stock_ssl": {
+              "include": "include/trading",
+              "library": "lib/libssl.so.10"
+            },
+            "shengli_stock_crypto": {
+              "include": "include/trading",
               "library": "lib/libcrypto.so.10"
             }
           }
