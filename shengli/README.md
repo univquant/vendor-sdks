@@ -22,3 +22,15 @@ The compatibility RPM SHA-256 is
 `17e9629a1d6a6bd0d56b1946640b041e5f61692755ba59b1495f5bae6a831eb6`.
 The catalog records each installed file's digest. Validate the checkout with
 `python3 tools/sdk_catalog.py verify --bundle shengli_stock`.
+
+## Vendor documentation for 1.3.243.13003
+
+- [期权交易接入规则 1.8](docs/1.3.243.13003/access-guide-1.8.doc) and [配套流程图](docs/1.3.243.13003/access-guide-1.8.vsd)
+- [241 版本接口变更](docs/1.3.243.13003/interface-changes-241.doc)
+- [裸协议报单](docs/1.3.243.13003/raw-orders.pdf) and [UDP 报单](docs/1.3.243.13003/udp-orders.pdf)
+- [上交所期权测试错误码 CV3.3](docs/1.3.243.13003/sse-option-errors-cv3.3-test.xlsx)
+
+The trading headers shipped with this release define the ABI. The older raw
+order examples omit the third transport argument of `SendRawData`. Select
+`PROTO_TYPE_TCP` or `PROTO_TYPE_UDP` explicitly. Use the current address
+structure's `UdpTradePort` when configuring the SDK's UDP connection.
