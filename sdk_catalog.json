@@ -391,6 +391,40 @@
           }
         }
       }
+    },
+    "exanic": {
+      "active": "content-3d8de6a77c0f",
+      "releases": {
+        "content-3d8de6a77c0f": {
+          "upstream_version": null,
+          "payload_directory": "exanic/userspace",
+          "manifest_sha256": "3d8de6a77c0f9dee59f243bd82a6aa080c39610ea9330d2d4e5658d666d7dee9",
+          "targets": {
+            "exanic": {
+              "include": "include",
+              "library": "lib/libexanic.a"
+            }
+          },
+          "files": {
+            "include/exanic/config.h": "a5c3056774b9aa6493c45f9c74160f3d140501c5336b5686d4a2505c7181e1db",
+            "include/exanic/const.h": "0f09d2c5dd8f75a987157ca85c5c43d22c13f9a488960dcb9043f693f2844206",
+            "include/exanic/exanic.h": "87045c4fc36f340158351287bbce43ebdf0ea82a354f0b891c8dc935dffb7e9e",
+            "include/exanic/fifo_if.h": "70d6dec972c368d541ddcce6ff16b7b7d80daabb3cd74ecb72b9d6fc573f71ca",
+            "include/exanic/fifo_rx.h": "bbb0bf3b01d630737033d1c5b1cd38c1bdbd22ab43e5ac3b2d460e51004276f8",
+            "include/exanic/fifo_tx.h": "5c2d9a7740d2ddc4c857a8be9bd5af7ec6e4a0cb48e1fbad5251493101f107bf",
+            "include/exanic/filter.h": "910589a51039a8dddc9eff4baa5daebeb56adb6b9cc316c6006b632a47a74aab",
+            "include/exanic/firewall.h": "62a4954ec662b62a527e11efbae7407071d3ff1cb418a64c8930e980f3a16560",
+            "include/exanic/hw_info.h": "5812046d25e1eaa54b496f4de8e59803e6efb96dcc5c0c15cede1647227d15c9",
+            "include/exanic/ioctl.h": "e2744302f6e4bf3e8cc8f99fa1a6691e21a12365a3a5b8624fd78027ba409d51",
+            "include/exanic/pcie_if.h": "0125834ed9ea5b4731a8b4b1429483429e49f7c945a10b537a9d67b2b0d444f5",
+            "include/exanic/port.h": "da9ee5bb8bcd54dfb2e268246e0396be957107cfb92fe2bc6e94668bf12535af",
+            "include/exanic/register.h": "1802e7be36df070c9d88ce7cc6acc40816917482e6be6ae269dff8185b1a85f9",
+            "include/exanic/time.h": "19f4095a08d9a8266af2dacf660f441f96dc647e7653ef5418f993e5a6fc5cc9",
+            "include/exanic/util.h": "f3e2b5bccc9e5a502b089200f5052b2d7f5158411e0e9d799ad8dfdb75dc2738",
+            "lib/libexanic.a": "377a0d7548cc6b491023bb385fa0d4bfa3f3c041d12562b495afc70760fc6dd3"
+          }
+        }
+      }
     }
   }
 }
