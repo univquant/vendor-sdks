@@ -71,7 +71,11 @@ foreach(_index RANGE ${_last_bundle})
             target_link_directories(${_target} INTERFACE "${VENDOR_SDK_RUNTIME_OUTPUT_DIRECTORY}")
         endif()
         target_link_directories(${_target} INTERFACE "${_link_directory}")
-        target_link_libraries(${_target} INTERFACE "${_link_name}")
+        if(_library_path MATCHES "\\.a$")
+            target_link_libraries(${_target} INTERFACE "${_library_path}")
+        else()
+            target_link_libraries(${_target} INTERFACE "-l${_link_name}")
+        endif()
         set_property(TARGET ${_target} APPEND PROPERTY INTERFACE_LINK_DEPENDS "${_fingerprint}")
         set_target_properties(${_target} PROPERTIES VENDOR_SDK_BUNDLE "${_bundle}"
             VENDOR_SDK_RELEASE "${_active}" VENDOR_SDK_LIBRARY "${_library_path}"
