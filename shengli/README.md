@@ -1,14 +1,17 @@
 # Shengli REM for Linux x86-64
 
-Select the active `shengli_stock` bundle through the SDK catalog. The trading
-and quote headers live in separate include trees. Each API defines its own
-fixed-point types and must be compiled in its own translation unit.
+Select the active `shengli_stock` bundle through the SDK catalog.
 
 | Component | Release | Source |
 | --- | --- | --- |
 | Trading | 1.3.243.13003 | Vendor option API, 2026-07-30. The runtime library is named `libRemStockTradeApi_1.8.so`. |
-| Quotes | ec2214665bbd | Unchanged EESQuote headers and library from the preceding delivery. The July trading package contained no quote library. |
 | OpenSSL compatibility | 1.0.2o-4.el8_10.4 | Rocky Linux 8 [compat-openssl10](https://dl.rockylinux.org/pub/rocky/8/AppStream/x86_64/os/Packages/c/compat-openssl10-1.0.2o-4.el8_10.4.x86_64.rpm). See the included OpenSSL license. |
+
+The `1.3.243.13003` delivery is trading-only and ships no quote library; do not
+bundle the incompatible legacy `libRemStockQuoteApi.so` (`ec2214665bbd`, 280-byte
+depth struct vs. live 288-byte EQS frames with `TradingPhaseCode[8]`) into it.
+Solar's `ShengliSnapshotSource` speaks the Shengli EQS TCP wire protocol
+natively without a vendor quote `.so`.
 
 The native trading SDK needs both `libssl.so.10` and `libcrypto.so.10`. Stage the
 matched pair in the adapter's local library directory. Leave system libraries
@@ -19,7 +22,7 @@ written by Eric Young (eay@cryptsoft.com).
 The upstream trading archive SHA-256 is
 `78b7dc6f8e72536818bcb53a63525ec6db6f9ac693abfc20b36b06d262d522be`.
 The compatibility RPM SHA-256 is
-`17e9629a1d6a6bd0d56b1946640b041e5f61692755ba59b1495f5bae6a831eb6`.
+`17e9629a1d6a6bd0d56b1946640b41e5f61692755ba59b1495f5bae6a831eb6`.
 The catalog records each installed file's digest. Validate the checkout with
 `python3 tools/sdk_catalog.py verify --bundle shengli_stock`.
 
